@@ -48,7 +48,7 @@ Paddle. Paddle loads the ROCm libraries and the OpenMP runtime from
 ## 3. Get the Source
 
 ```bash
-git clone --depth 1 --branch rocm-enablement https://github.com/AMD-Ecosystem/Paddle.git
+git clone --depth 1 --branch amd-develop https://github.com/AMD-Ecosystem/Paddle.git
 cd Paddle
 ```
 
